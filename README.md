@@ -1,7 +1,7 @@
 # md-studio-ext-sample
 A sample extension for Voalc Markdown studio markdown quirks.
 
-Provide underline to `++text++` and change behaviour of `:::note` to note (aside tag)
+Provide underline to `++text++` (inst tag) and change behaviour of `:::note` to note (aside tag)
 
 ```json
 
