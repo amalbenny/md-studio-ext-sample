@@ -41,4 +41,5 @@ Provide underline to `++text++` (inst tag) and change behaviour of `:::note` to 
       }
     }
   ]
-}```
+}
+```
